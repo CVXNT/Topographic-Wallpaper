@@ -1,0 +1,71 @@
+html,
+body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: none;
+
+  background-color: #101010;
+}
+
+#res-canvas {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.fps-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.4rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+
+  > p {
+    all: unset;
+    font-weight: bold;
+    font-family: "Nunito", sans-serif;
+  }
+}
+
+/* Date/time overlay styles */
+.datetime-container {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  /* background-color: rgba(0, 0, 0, 0.35); */
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+  font-family: "Nunito", sans-serif;
+  text-align: center;
+  pointer-events: none; /* allow mouse to interact with canvas underneath */
+  min-width: 240px;
+}
+.datetime-line {
+  line-height: 1;
+  margin: 0.08rem 0;
+  padding: 0;
+  font-weight: 800;
+  user-select: none;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+#time-line {
+  font-size: 7rem;
+}
+#weekday-line {
+  font-size: 1.5rem;
+  opacity: 0.5;
+}
+#date-line {
+  font-size: 1.1rem;
+  opacity: 0.5;
+}

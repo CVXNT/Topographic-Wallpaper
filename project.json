@@ -1,0 +1,55 @@
+
+{
+  "contentrating": "Everyone",
+  "description": "Topology background with mouse interaction and animation",
+  "file": "interactive_topo.html",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "Scheme color",
+        "type": "color",
+        "value": "0 0 0"
+      },
+      "show_datetime": {
+        "order": 1,
+        "text": "Show date/time",
+        "type": "bool",
+        "value": true
+      },
+      "datetime_color": {
+        "order": 2,
+        "text": "Date/time color",
+        "type": "color",
+        "value": "255 255 255"
+      },
+      "datetime_position": {
+        "order": 3,
+        "text": "Date/time position",
+        "type": "dropdown",
+        "options": [
+          { "text": "Center", "value": "center" },
+          { "text": "Top left", "value": "top-left" },
+          { "text": "Top right", "value": "top-right" },
+          { "text": "Bottom center", "value": "bottom-center" }
+        ],
+        "value": "center"
+      },
+      "datetime_scale": {
+        "order": 4,
+        "text": "Date/time scale (percent)",
+        "type": "int",
+        "min": 50,
+        "max": 300,
+        "value": 100
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "ratingsex": "none",
+  "ratingviolence": "none",
+  "tags": ["Abstract"],
+  "title": "Interactive Topology",
+  "type": "web",
+  "version": 0
+}
